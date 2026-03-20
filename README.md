@@ -1,5 +1,7 @@
 # OpenTelemetry php contrib library
 
+Vibe-coded, not checked or tested (YET)
+
 ![CI Build](https://github.com/open-telemetry/opentelemetry-php-contrib/workflows/PHP%20QA/badge.svg)
 [![codecov](https://codecov.io/gh/open-telemetry/opentelemetry-php-contrib/branch/main/graph/badge.svg)](https://codecov.io/gh/open-telemetry/opentelemetry-php-contrib)
 
